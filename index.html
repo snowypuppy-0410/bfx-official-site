@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蝴蝶效应_BFx · 五维介质同人音乐社团</title>
+  <meta name="description" content="蝴蝶效应_BFx —— 五维介质同人音乐社团。为星尘、海伊、诗岸、苍穹、赤羽等虚拟歌姬创作原创音乐。首张专辑《溯流》已发布，第二张专辑《时钟重同步》筹备中。" />
+  <link rel="icon" type="image/png" href="./assets/logo-DwIYUVj7.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <script type="module" crossorigin src="./assets/index-e1bjdR2v.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BM6k1aCK.css">
+</head>
+<body>
+  <!-- 深海氛围层：光束 / 气泡画布 / 背景光晕 -->
+  <div class="ocean" aria-hidden="true">
+    <div class="ocean__glow"></div>
+    <div class="rays">
+      <i class="ray ray--1"></i>
+      <i class="ray ray--2"></i>
+      <i class="ray ray--3"></i>
+      <i class="ray ray--4"></i>
+      <i class="ray ray--5"></i>
+    </div>
+    <canvas id="bubbles"></canvas>
+  </div>
+
+  <!-- 导航 -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top">
+      <img src="./assets/logo-DwIYUVj7.png" alt="蝴蝶效应_BFx 社团标志（蝴蝶音符 · BFx · 溯流）" class="nav__logo" />
+    </a>
+    <nav class="nav__links">
+      <a href="#about">关于</a>
+      <a href="#album">溯流</a>
+      <a href="#singers">歌姬</a>
+      <a href="#next">新专</a>
+      <a href="#links">关注</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- 1 · HERO -->
+    <section class="hero">
+      <div class="hero__bg" id="heroBg" aria-hidden="true"></div>
+      <div class="hero__inner" id="heroInner">
+        <img src="./assets/logo-DwIYUVj7.png" alt="蝴蝶效应_BFx 社团标志：蝴蝶高音谱号、BFx 与「溯流」书法字" class="hero__logo" />
+        <h1 class="hero__name">蝴蝶效应<span class="hero__suffix">_BFx</span></h1>
+        <p class="hero__tagline">五维介质同人音乐社团 · 虚拟歌姬原创音乐</p>
+        <p class="hero__sub">微小的振翅，激起音乐的涟漪</p>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="向下滚动">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- 2 · 关于我们 -->
+    <section class="section about" id="about">
+      <div class="reveal">
+        <p class="section__eyebrow">ABOUT · 关于我们</p>
+        <h2 class="section__title">一只蝴蝶的振翅</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <p>
+            <strong>蝴蝶效应_BFx</strong> 是一个以
+            <strong>五维介质（Quadimension）</strong>旗下虚拟歌姬为核心的同人音乐社团。
+            我们相信，再微小的振翅，也能在深海之下激起回荡的涟漪——
+            正如每一段旋律，都始于一个不起眼的心动瞬间。
+          </p>
+          <p>
+            社团以 <span class="badge badge--xc">星尘</span>
+            <span class="badge badge--hy">海伊</span>
+            <span class="badge badge--sa">诗岸</span>
+            三位歌姬的歌声为笔触，写下关于海、星光与梦的原创新曲。
+            2025 年，我们带来了首张原创专辑<a href="#album" class="textlink">《溯流》</a>；
+            而新的涟漪，正在水面之下悄然汇聚——<a href="#next" class="textlink">《时钟重同步》</a>，敬请期待。
+          </p>
+          <p class="about__note">非商业同人社团 · 因热爱而聚，为歌而鸣。</p>
+        </div>
+        <div class="about__chars reveal" aria-hidden="true">
+          <img src="./assets/char_xingchen-C5jIENeE.png" alt="" class="float float--a" />
+          <img src="./assets/char_haiyi-DgSNLZK7.png" alt="" class="float float--b" />
+          <img src="./assets/char_shian-Bs1vIsQc.png" alt="" class="float float--c" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · 最新专辑《溯流》 -->
+    <section class="section album" id="album">
+      <div class="reveal">
+        <p class="section__eyebrow">1ST ALBUM · 首张专辑</p>
+        <h2 class="section__title">溯流而上，循声而归</h2>
+      </div>
+
+      <div class="album__head">
+        <div class="album__cover reveal" id="coverTilt">
+          <img src="./assets/album_cover-6OnzRjiU.jpg" alt="首张专辑《溯流》封面：三位虚拟歌姬的水下插画" />
+          <div class="album__cover-glow" aria-hidden="true"></div>
+        </div>
+        <div class="album__meta reveal">
+          <img src="./assets/suliu_logo-B-dBN06m.png" alt="《溯流》专辑书法题字" class="album__logo" />
+          <p class="album__desc">
+            社团首张原创专辑。十三首曲子，如十三枚沉入海底的时间胶囊——
+            关于告别与重逢、雨与雪、深海与星海。
+            星尘、海伊、诗岸的歌声在此交汇，逆流而上，回到一切开始的地方。
+          </p>
+          <ul class="album__facts">
+            <li><span>专辑名称</span><b>溯流</b></li>
+            <li><span>发行年份</span><b>2025</b></li>
+            <li><span>收录曲目</span><b>全 13 曲</b></li>
+            <li><span>出演歌姬</span><b>星尘 · 海伊 · 诗岸</b></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tracklist reveal" id="tracklist">
+        <div class="tracklist__head">
+          <h3>收录曲目 <em>Tracklist</em></h3>
+          <p>点击曲目展开完整制作名单</p>
+        </div>
+        <!-- 曲目由 JS 渲染 -->
+      </div>
+    </section>
+
+    <!-- 4 · 歌姬 -->
+    <section class="section singers" id="singers">
+      <div class="reveal">
+        <p class="section__eyebrow">VOCALISTS · 歌姬</p>
+        <h2 class="section__title">深海里的三种声音</h2>
+      </div>
+      <div class="singers__grid">
+        <figure class="singer reveal">
+          <div class="singer__img singer__img--xc"><img src="./assets/char_xingchen-C5jIENeE.png" alt="星尘 Q 版立绘" /></div>
+          <figcaption>
+            <b class="c-xc">星尘</b>
+            <span>Stardust · 银紫长发的星之少女，歌声如星屑洒落海面</span>
+          </figcaption>
+        </figure>
+        <figure class="singer reveal">
+          <div class="singer__img singer__img--hy"><img src="./assets/char_haiyi-DgSNLZK7.png" alt="海伊 Q 版立绘" /></div>
+          <figcaption>
+            <b class="c-hy">海伊</b>
+            <span>Haiyi · 头戴水母的海之少女，歌声里有潮汐的呼吸</span>
+          </figcaption>
+        </figure>
+        <figure class="singer reveal">
+          <div class="singer__img singer__img--sa"><img src="./assets/char_shian-Bs1vIsQc.png" alt="诗岸 Q 版立绘" /></div>
+          <figcaption>
+            <b class="c-sa">诗岸</b>
+            <span>Shian · 金色双马尾的诗之少女，在岸边拾捡词句的贝壳</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 5 · 第二张专辑《时钟重同步》 -->
+    <section class="section next" id="next">
+      <div class="next__card reveal">
+        <p class="section__eyebrow">2ND ALBUM · COMING SOON</p>
+        <div class="next__logo-wrap">
+          <img src="./assets/album2_logo-BoQLiKwM.png" alt="第二张专辑《时钟重同步》标题 Logo" class="next__logo" />
+        </div>
+        <p class="next__q">筹 备 中 …</p>
+        <p class="next__desc">
+          当时针逆着洋流重新对齐，散落的歌声将再次同频。<br />
+          社团第二张原创专辑<strong>《时钟重同步》</strong>现正筹备中——
+          这一次，五维介质五位歌姬全员集结：<br class="next__br" />
+          星尘、海伊、诗岸、苍穹、赤羽，五种声音，一次重新的同步。
+        </p>
+        <div class="next__singers" aria-label="出演歌姬：星尘、海伊、诗岸、苍穹、赤羽">
+          <span class="badge badge--xc">星尘</span>
+          <span class="badge badge--hy">海伊</span>
+          <span class="badge badge--sa">诗岸</span>
+          <span class="badge badge--cq">苍穹</span>
+          <span class="badge badge--cy">赤羽</span>
+        </div>
+        <div class="next__dots" aria-hidden="true"><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <!-- 6 · 关注我们 -->
+    <section class="section links" id="links">
+      <div class="reveal">
+        <p class="section__eyebrow">FOLLOW US · 关注我们</p>
+        <h2 class="section__title">在各处听见我们</h2>
+        <p class="section__lead">B 站主页已开通，其余平台陆续开放中。</p>
+      </div>
+      <div class="links__grid reveal" id="linkGrid"><!-- 链接由 JS 渲染 --></div>
+    </section>
+  </main>
+
+  <!-- 7 · 页脚 -->
+  <footer class="footer">
+    <img src="./assets/logo-DwIYUVj7.png" alt="" class="footer__logo" aria-hidden="true" />
+    <p class="footer__copy">© 2025 蝴蝶效应_BFx · Butterfly Effect</p>
+    <p class="footer__disclaimer">
+      本网站为同人社团主页，与官方无关。「星尘」「海伊」「诗岸」「苍穹」「赤羽」等角色版权归五维介质（Quadimension）所有。
+    </p>
+  </footer>
+
+  <!-- 复制提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
